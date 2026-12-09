@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testimonials | Fairbanks Family Dentistry</title>
+<meta name="description" content="What patients, a periodontist and a fellow dentist say about Dr. Brian E. Yamamoto in Fairbanks, AK.">
+<meta name="theme-color" content="#070f24">
+<link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+<link rel="apple-touch-icon" href="assets/logo-mark.png">
+<script>
+(function(){
+  /* Keep every picture visible: stock photo for scenes, aurora tile as last resort. */
+  var POOL = ["https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3845553/pexels-photo-3845553.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3952125/pexels-photo-3952125.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3952127/pexels-photo-3952127.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3952136/pexels-photo-3952136.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4269934/pexels-photo-4269934.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3779711/pexels-photo-3779711.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3845767/pexels-photo-3845767.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/5622251/pexels-photo-5622251.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4269943/pexels-photo-4269943.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4269696/pexels-photo-4269696.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4270361/pexels-photo-4270361.jpeg?auto=compress&cs=tinysrgb&w=1400"], used = {};
+  function tile(){var t='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070f24"/><stop offset="1" stop-color="#13294d"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5cf2b5"/><stop offset=".5" stop-color="#2ad4d9"/><stop offset="1" stop-color="#9b7bff"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><path d="M0 330C160 220 300 300 420 240s260-120 380-80" stroke="url(#a)" stroke-width="60" fill="none" opacity=".55"/></svg>';return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(t);}
+  document.addEventListener('error', function(e){
+    var el = e.target; if (!el || el.tagName !== 'IMG') return;
+    var alt = el.getAttribute('data-alt-src'); if (alt) { el.removeAttribute('data-alt-src'); el.src = alt; return; }
+    var tries = +(el.getAttribute('data-fb-try') || 0); el.setAttribute('data-fb-try', tries + 1);
+    if (el.getAttribute('data-fb') === 'hide') { el.style.display = 'none'; return; }
+    if (tries > 4) { el.src = tile(); return; }
+    var h = 0, src = el.getAttribute('src') || ''; for (var i = 0; i < src.length; i++) h = (h * 31 + src.charCodeAt(i)) >>> 0;
+    for (var k = 0; k < POOL.length; k++) { var c = POOL[(h + k + tries) % POOL.length]; if (!used[c] || k === POOL.length - 1) { used[c] = 1; if (c !== src) { el.src = c; return; } } }
+    el.src = tile();
+  }, true);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-head: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  /* Aurora palette: polar-night navy, northern-lights green, glacier teal, aurora violet, snow */
+  --color-night: #070f24; --color-night-2: #0b1d3a; --color-night-3: #13294d;
+  --color-aurora: #5cf2b5; --color-glacier: #2ad4d9; --color-teal-ink: #0c8f94; --color-violet: #9b7bff; --color-snow: #f6f9fc; --color-ice: #e8f1f8; --color-gold: #ffcf6b;
+  --ease-soft: cubic-bezier(.22, .61, .36, 1);
+  --animate-aurora: aurora 16s ease-in-out infinite alternate; --animate-aurora-2: aurora2 20s ease-in-out infinite alternate;
+  --animate-twinkle: twinkle 3s ease-in-out infinite; --animate-marquee: marquee 50s linear infinite; --animate-marquee-r: marqueer 56s linear infinite;
+  --animate-float: float 6s ease-in-out infinite; --animate-shimmer: shimmer 6s linear infinite;
+  @keyframes aurora { 0% { transform: translate3d(-8%, 0, 0) skewY(-6deg) scaleY(1); opacity: .75 } 50% { opacity: 1 } 100% { transform: translate3d(8%, -4%, 0) skewY(4deg) scaleY(1.25); opacity: .85 } }
+  @keyframes aurora2 { 0% { transform: translate3d(10%, 4%, 0) skewY(5deg) } 100% { transform: translate3d(-10%, -2%, 0) skewY(-5deg) scaleY(1.2) } }
+  @keyframes twinkle { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
+  @keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+  @keyframes marqueer { from { transform: translateX(-50%) } to { transform: translateX(0) } }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+  @keyframes shimmer { from { background-position: 0% 50% } to { background-position: 200% 50% } }
+}
+@layer base {
+  html { overflow-x: clip; scroll-behavior: smooth; }
+  body { @apply bg-snow font-sans text-night-2 antialiased; overflow-x: clip; }
+  h1, h2, h3 { font-family: var(--font-head); font-weight: 600; letter-spacing: -0.03em; line-height: 1.04; }
+  ::selection { @apply bg-aurora text-night; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-glacier rounded-md; }
+  [hidden] { display: none !important; }
+}
+@layer components {
+  .kick-dark { @apply inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[.16em] border-white/15 bg-white/5 text-aurora backdrop-blur; } .kick-light { @apply inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[.16em] border-teal-ink/20 bg-white text-teal-ink; }
+  .grad { background: linear-gradient(100deg, #5cf2b5, #2ad4d9 35%, #9b7bff 70%, #5cf2b5); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; @apply animate-shimmer; padding-bottom: .08em; }
+  .glass { @apply border border-white/12 bg-white/[.06] backdrop-blur-xl shadow-[inset_0_1px_0_rgb(255_255_255/.12),0_30px_80px_-30px_rgb(0_0_0/.6)]; }
+  .sky { @apply relative isolate overflow-hidden bg-night text-white; background-image: radial-gradient(1200px 600px at 70% -10%, rgb(19 41 77 / .9), transparent), linear-gradient(180deg, #070f24, #0b1d3a); }
+  .ribbon { @apply pointer-events-none absolute rounded-[50%] blur-3xl mix-blend-screen; }
+  [data-stars] { @apply pointer-events-none absolute inset-0; } [data-stars] i { @apply absolute rounded-full bg-white animate-twinkle; }
+  [data-glow] { position: relative; isolation: isolate; }
+  [data-glow]::before { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; opacity: 0; transition: opacity .4s; background: radial-gradient(400px circle at var(--mx,50%) var(--my,50%), rgb(92 242 181 / .16), transparent 60%); }
+  [data-glow]:hover::before { opacity: 1; }
+  .js [data-reveal] { opacity: 0; transform: translateY(32px); filter: blur(6px); transition: opacity 1s var(--ease-soft), transform 1s var(--ease-soft), filter 1s var(--ease-soft); }
+  .js [data-reveal].in { opacity: 1; transform: none; filter: none; }
+  [data-reveal][data-d="1"] { transition-delay: .1s; } [data-reveal][data-d="2"] { transition-delay: .2s; } [data-reveal][data-d="3"] { transition-delay: .3s; }
+  #hdr { transition: background-color .4s, box-shadow .4s, border-color .4s; }
+  #hdr.is-solid { @apply border-white/10 bg-night/80 shadow-[0_10px_30px_-15px_rgb(0_0_0/.6)] backdrop-blur-xl; }
+  .nav-a { @apply rounded-full px-4 py-2 text-sm font-medium text-white/75 transition hover:bg-white/10 hover:text-white; } .nav-a.is-active { @apply bg-white/10 text-white; }
+  #menu { clip-path: inset(0 0 100% 0); transition: clip-path .6s var(--ease-soft); } #menu.is-open { clip-path: inset(0 0 0 0); }
+  .bento img { transition: transform 1.2s var(--ease-soft); } .bento:hover img { transform: scale(1.07); }
+  .bento .arr { transition: transform .4s var(--ease-soft), background-color .3s; } .bento:hover .arr { transform: rotate(-45deg); @apply bg-aurora text-night; }
+  .marq:hover > div { animation-play-state: paused; }
+  details[open] .faq-ic { transform: rotate(45deg); @apply bg-night-2 text-aurora; }
+  [data-day-row].is-today { @apply bg-aurora/15 font-semibold text-white; }
+  [data-open] .dot { @apply bg-gold; } [data-open].is-open .dot { @apply bg-aurora; box-shadow: 0 0 0 4px rgb(92 242 181 / .25); }
+  #totop { opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .3s, transform .3s, visibility .3s; } #totop.is-on { opacity: 1; visibility: visible; transform: none; }
+  .fld { @apply mt-1.5 block w-full rounded-2xl border border-white/12 bg-white/[.06] px-4 py-3.5 text-white placeholder:text-white/35 transition focus:border-aurora focus:bg-white/[.1] focus:outline-none focus:ring-4 focus:ring-aurora/15 disabled:text-white/35; color-scheme: dark; }
+  .fld option, .fld optgroup { @apply bg-night-2 text-white; }
+  .fl { @apply text-sm font-medium text-white/75; }
+  .dchip { @apply min-w-[68px] shrink-0 rounded-2xl border border-white/12 bg-white/[.05] px-2 py-2.5 text-center text-white transition hover:-translate-y-0.5 hover:border-aurora/60; }
+  .dchip.is-fri { @apply border-dashed border-gold/50; }
+  .dchip[aria-pressed="true"] { @apply border-transparent bg-gradient-to-br from-aurora to-glacier text-night shadow-[0_14px_30px_-10px_rgb(92_242_181/.7)]; }
+  [data-hint].is-error { @apply text-rose-300; } [data-hint].is-warn { @apply text-gold; }
+}
+@utility btn { @apply inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3.5 text-sm font-semibold transition duration-300; }
+@utility btn-aurora { @apply btn bg-gradient-to-r from-aurora to-glacier text-night shadow-[0_14px_40px_-12px_rgb(92_242_181/.75)] hover:-translate-y-0.5 hover:shadow-[0_18px_50px_-10px_rgb(42_212_217/.8)]; }
+@utility btn-glass { @apply btn border border-white/20 bg-white/5 text-white backdrop-blur hover:bg-white hover:text-night; }
+@utility btn-night { @apply btn bg-night-2 text-white hover:bg-night-3; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+<script src="assets/ff.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Fairbanks Family Dentistry", "alternateName": "Dentist Fairbanks AK", "slogan": "Treating your family how we would treat our family since 1985.", "telephone": "+1-907-452-5547", "email": "info@brianyamamoto.com", "url": "https://www.dentistfairbanksak.com", "founder": {"@type": "Person", "name": "Brian E. Yamamoto", "honorificSuffix": "DDS"}, "foundingDate": "1985", "address": {"@type": "PostalAddress", "streetAddress": "2136 Airport Way #2", "addressLocality": "Fairbanks", "addressRegion": "AK", "postalCode": "99701", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 64.8372517, "longitude": -147.7689336}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "08:00", "closes": "17:00"}], "paymentAccepted": "Insurance, CareCredit, Credit card, Check, Cash"}</script>
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[99] focus:rounded-full focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
+<div class="fixed inset-x-0 top-0 z-[70] h-0.5"><div id="progress" class="h-full origin-left scale-x-0 bg-gradient-to-r from-aurora via-glacier to-violet"></div></div>
+<header id="hdr" class="fixed inset-x-0 top-0 z-50 border-b border-transparent text-white">
+  <div class="mx-auto flex max-w-[1320px] items-center justify-between gap-6 px-5 py-4 sm:px-8">
+    <a href="index.html" aria-label="Fairbanks Family Dentistry home" class="shrink-0"><img src="assets/logo-light.svg" alt="Fairbanks Family Dentistry" width="232" height="56" class="h-11 w-auto sm:h-12"></a>
+    <nav class="glass hidden items-center gap-1 rounded-full p-1.5 lg:flex" aria-label="Main"><a href="index.html" class="nav-a ">Home</a><a href="about.html" class="nav-a ">About</a><a href="services.html" class="nav-a ">Services</a><a href="testimonials.html" class="nav-a is-active">Testimonials</a><a href="contact.html" class="nav-a ">Contact</a></nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:+19074525547" class="btn-glass hidden !py-3 xl:inline-flex"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (907) 452-5547</a>
+      <a href="contact.html#book" class="btn-aurora hidden !py-3 sm:inline-flex">Book a visit</a>
+      <button type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="glass relative z-[60] grid size-11 place-items-center rounded-full lg:hidden"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h10"/></svg></button>
+    </div>
+  </div>
+</header>
+<div id="menu" class="sky fixed inset-0 z-[55] overflow-y-auto px-6 pb-10 pt-28 lg:hidden" role="dialog" aria-label="Menu">
+  <div data-stars="40" aria-hidden="true"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[70%] overflow-hidden">
+  <div class="ribbon -left-1/4 top-[8%] h-56 w-[90%] animate-aurora bg-gradient-to-r from-aurora/0 via-aurora/45 to-glacier/0"></div>
+  <div class="ribbon left-[10%] top-[20%] h-44 w-[85%] animate-aurora-2 bg-gradient-to-r from-violet/0 via-violet/40 to-glacier/0"></div>
+  <div class="ribbon -right-1/4 top-[2%] h-40 w-[70%] animate-aurora bg-gradient-to-r from-glacier/0 via-glacier/35 to-aurora/0 [animation-delay:-6s]"></div>
+</div>
+  <nav class="relative" aria-label="Mobile"><a href="index.html" class="flex items-center justify-between border-b border-white/10 py-5 font-head text-3xl font-semibold">Home<svg class="size-6 text-aurora" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="about.html" class="flex items-center justify-between border-b border-white/10 py-5 font-head text-3xl font-semibold">About<svg class="size-6 text-aurora" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="services.html" class="flex items-center justify-between border-b border-white/10 py-5 font-head text-3xl font-semibold">Services<svg class="size-6 text-aurora" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="testimonials.html" class="flex items-center justify-between border-b border-white/10 py-5 font-head text-3xl font-semibold">Testimonials<svg class="size-6 text-aurora" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="flex items-center justify-between border-b border-white/10 py-5 font-head text-3xl font-semibold">Contact<svg class="size-6 text-aurora" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+  <div class="relative mt-10 grid gap-3"><a href="contact.html#book" class="btn-aurora"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Book a visit</a><a href="tel:+19074525547" class="btn-glass"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (907) 452-5547</a></div>
+</div>
+<main id="main">
+<section class="sky">
+  <div data-stars="60" aria-hidden="true"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[70%] overflow-hidden">
+  <div class="ribbon -left-1/4 top-[8%] h-56 w-[90%] animate-aurora bg-gradient-to-r from-aurora/0 via-aurora/45 to-glacier/0"></div>
+  <div class="ribbon left-[10%] top-[20%] h-44 w-[85%] animate-aurora-2 bg-gradient-to-r from-violet/0 via-violet/40 to-glacier/0"></div>
+  <div class="ribbon -right-1/4 top-[2%] h-40 w-[70%] animate-aurora bg-gradient-to-r from-glacier/0 via-glacier/35 to-aurora/0 [animation-delay:-6s]"></div>
+</div>
+  <div class="relative mx-auto max-w-[1320px] px-5 pb-16 pt-40 sm:px-8 lg:pb-24 lg:pt-48">
+    <span data-reveal class="kick-dark"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z"/></svg> Testimonials</span>
+    <h1 data-reveal data-d="1" class="mt-6 max-w-4xl text-5xl sm:text-7xl">Words from <span class="grad">our patients.</span></h1>
+    <p data-reveal data-d="2" class="mt-6 max-w-xl text-lg text-white/70">From a periodontist and a fellow dentist to long-time and first-time patients.</p>
+  </div>
+  <svg class="relative block h-14 w-full text-snow sm:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 48C240 80 480 80 720 56S1200 0 1440 24V80H0Z"/></svg>
+</section>
+<section class="mx-auto max-w-[1320px] px-5 py-20 sm:px-8"><div class="grid gap-5 md:grid-cols-3"><figure data-reveal data-d="0" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 md:col-span-2">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-3xl sm:text-4xl font-medium leading-snug">“I would, without any reservation, recommend Dr Yamamoto.”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">D</span><span class="leading-tight"><span class="block font-semibold">Dr. Ralph Arnold</span><span class="block text-xs text-night-2/50">Periodontist</span></span></figcaption></figure><figure data-reveal data-d="1" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“It was an honor to be a part of his office.”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">J</span><span class="leading-tight"><span class="block font-semibold">James Cerney DDS</span><span class="block text-xs text-night-2/50">Associate &amp; fellow dentist</span></span></figcaption></figure><figure data-reveal data-d="2" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“His skill and service has been outstanding, that's why he's still my dentist.”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">M</span><span class="leading-tight"><span class="block font-semibold">Marc Lee</span><span class="block text-xs text-night-2/50">Wildlife biologist &amp; artist · long-time patient</span></span></figcaption></figure><figure data-reveal data-d="0" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“He is highly skilled and has a gentle touch.”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">D</span><span class="leading-tight"><span class="block font-semibold">Dave Crowley</span><span class="block text-xs text-night-2/50">Wildlife biologist · long-time patient</span></span></figcaption></figure><figure data-reveal data-d="1" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“I was very satisfied with his work.”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">S</span><span class="leading-tight"><span class="block font-semibold">Scott Whalin</span><span class="block text-xs text-night-2/50">Long-time patient</span></span></figcaption></figure><figure data-reveal data-d="2" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“I highly recommend him!”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">M</span><span class="leading-tight"><span class="block font-semibold">Mitch Flynn</span><span class="block text-xs text-night-2/50">Fire Chief · long-time patient</span></span></figcaption></figure><figure data-reveal data-d="0" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“Dr. Yamamoto has been my dentist for over 20 years.”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">T</span><span class="leading-tight"><span class="block font-semibold">Tom Simpson</span><span class="block text-xs text-night-2/50">Wildlife biologist &amp; farmer · long-time patient</span></span></figcaption></figure><figure data-reveal data-d="1" data-glow class="flex flex-col rounded-[1.75rem] bg-white p-7 ring-1 ring-night/5 ">
+  <span class="text-aurora"><svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 18v-5.5C4 8.4 6.1 6 10 5.5v2.4c-1.9.5-2.8 1.8-2.8 4.1H10V18H4Zm10 0v-5.5c0-4.1 2.1-6.5 6-7v2.4c-1.9.5-2.8 1.8-2.8 4.1H20V18h-6Z"/></svg></span><blockquote class="mt-4 flex-1 font-head text-xl font-medium leading-snug">“I'll be back! Probably with the whole family!”</blockquote>
+  <figcaption class="mt-6 flex items-center gap-3"><span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-aurora to-violet font-semibold text-night">D</span><span class="leading-tight"><span class="block font-semibold">Diana K. Murrill</span><span class="block text-xs text-night-2/50">First-time patient</span></span></figcaption></figure></div>
+  <p class="mt-8 text-center text-sm text-night-2/50">Short excerpts — read the full testimonials on <a href="https://www.dentistfairbanksak.com/testimonials" target="_blank" rel="noopener" class="font-semibold text-teal-ink underline">our current site</a>.</p></section></main>
+<section class="sky">
+  <div data-stars="60" aria-hidden="true"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[70%] overflow-hidden">
+  <div class="ribbon -left-1/4 top-[8%] h-56 w-[90%] animate-aurora bg-gradient-to-r from-aurora/0 via-aurora/45 to-glacier/0"></div>
+  <div class="ribbon left-[10%] top-[20%] h-44 w-[85%] animate-aurora-2 bg-gradient-to-r from-violet/0 via-violet/40 to-glacier/0"></div>
+  <div class="ribbon -right-1/4 top-[2%] h-40 w-[70%] animate-aurora bg-gradient-to-r from-glacier/0 via-glacier/35 to-aurora/0 [animation-delay:-6s]"></div>
+</div>
+  <div class="relative mx-auto max-w-[1320px] px-5 py-24 text-center sm:px-8 lg:py-32">
+    <span data-reveal class="kick-dark"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z"/></svg> Fairbanks · since 1985</span>
+    <h2 data-reveal data-d="1" class="mx-auto mt-6 max-w-4xl text-5xl sm:text-7xl">Your family, treated like <span class="grad">ours.</span></h2>
+    <p data-reveal data-d="2" class="mx-auto mt-6 max-w-xl text-lg text-white/70">Pick a day and time online — we'll call to confirm.</p>
+    <div data-reveal data-d="3" class="mt-10 flex flex-wrap justify-center gap-3"><a href="contact.html#book" class="btn-aurora"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Book a visit</a><a href="tel:+19074525547" class="btn-glass"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (907) 452-5547</a></div>
+  </div>
+</section>
+<footer class="relative bg-night text-white/65">
+  <div class="mx-auto max-w-[1320px] px-5 pb-28 pt-16 sm:px-8 md:pb-10">
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+      <div><img src="assets/logo-light.svg" alt="Fairbanks Family Dentistry" width="232" height="56" class="h-12 w-auto"><p class="mt-5 max-w-xs text-sm leading-relaxed">Dr. Brian E. Yamamoto, DDS — caring for Fairbanks families since 1985.</p>
+        <a href="https://www.facebook.com/Yamamoto-Brian-E-DDS" target="_blank" rel="noopener" class="btn-glass mt-6 !px-4 !py-2 text-xs">Facebook <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      <div><p class="text-xs font-semibold uppercase tracking-[.2em] text-white/40">Services</p><ul class="mt-4 space-y-2 text-sm"><li><a href="services.html#family" class="hover:text-aurora">Family Dentistry</a></li><li><a href="services.html#implants" class="hover:text-aurora">Implant Restorations</a></li><li><a href="services.html#cleaning" class="hover:text-aurora">Teeth Cleaning</a></li><li><a href="services.html#cosmetic" class="hover:text-aurora">Cosmetic Dentistry</a></li><li><a href="services.html#crowns" class="hover:text-aurora">Crowns &amp; Bridges</a></li><li><a href="services.html#dentures" class="hover:text-aurora">Dentures</a></li></ul></div>
+      <div><p class="text-xs font-semibold uppercase tracking-[.2em] text-white/40">Hours</p><ul class="mt-4 space-y-1 text-sm"><li data-day-row="1" class="flex justify-between gap-4 rounded-lg px-2 py-1.5"><span>Mon</span><span>8 – 5</span></li><li data-day-row="2" class="flex justify-between gap-4 rounded-lg px-2 py-1.5"><span>Tue</span><span>8 – 5</span></li><li data-day-row="3" class="flex justify-between gap-4 rounded-lg px-2 py-1.5"><span>Wed</span><span>8 – 5</span></li><li data-day-row="4" class="flex justify-between gap-4 rounded-lg px-2 py-1.5"><span>Thu</span><span>8 – 5</span></li><li data-day-row="5" class="flex justify-between gap-4 rounded-lg px-2 py-1.5"><span>Fri</span><span>By appt.</span></li></ul></div>
+      <div><p class="text-xs font-semibold uppercase tracking-[.2em] text-white/40">Visit</p><a href="https://maps.google.com?q=2136+Airport+Way+%232++Fairbanks%2C+AK++99701" target="_blank" rel="noopener" class="mt-4 block text-sm hover:text-aurora">2136 Airport Way #2<br>Fairbanks, AK 99701</a><a href="tel:+19074525547" class="mt-3 block font-head text-2xl font-semibold text-white">(907) 452-5547</a><a href="mailto:info@brianyamamoto.com" class="mt-1 block text-sm hover:text-aurora">info@brianyamamoto.com</a>
+        <div class="mt-4 flex gap-2"><a href="https://maps.google.com?q=2136+Airport+Way+%232++Fairbanks%2C+AK++99701" target="_blank" rel="noopener" class="rounded-full border border-white/15 px-3 py-1.5 text-xs transition hover:border-aurora hover:text-aurora">Google Maps</a><a href="https://waze.com/ul?p=2136+Airport+Way+%232++Fairbanks%2C+AK++99701&ll=64.8372517,-147.7689336&navigate=yes" target="_blank" rel="noopener" class="rounded-full border border-white/15 px-3 py-1.5 text-xs transition hover:border-aurora hover:text-aurora">Waze</a><a href="https://moovit.com/?to=2136+Airport+Way+%232++Fairbanks%2C+AK++99701&tll=64.8372517_-147.7689336&metroId=1" target="_blank" rel="noopener" class="rounded-full border border-white/15 px-3 py-1.5 text-xs transition hover:border-aurora hover:text-aurora">Moovit</a></div></div>
+    </div>
+    <div class="mt-12 flex flex-col justify-between gap-2 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row"><p>© <span data-year>2026</span> Fairbanks Family Dentistry · Dr. Brian E. Yamamoto, DDS</p><p>Treating your family how we would treat our family since 1985.</p></div>
+  </div>
+</footer>
+<button type="button" id="totop" aria-label="Back to top" class="fixed bottom-24 right-4 z-40 grid size-12 place-items-center rounded-full bg-gradient-to-br from-aurora to-glacier text-night shadow-lg md:bottom-6 md:right-6"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+<nav class="glass fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full !bg-night/85 p-1.5 text-white md:hidden" aria-label="Quick actions">
+  <a href="tel:+19074525547" class="flex items-center justify-center gap-2 rounded-full py-3 text-sm font-semibold"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Call</a>
+  <a href="contact.html#book" class="rounded-full bg-gradient-to-r from-aurora to-glacier py-3 text-center text-sm font-semibold text-night">Book a visit</a>
+</nav>
+</body>
+</html>

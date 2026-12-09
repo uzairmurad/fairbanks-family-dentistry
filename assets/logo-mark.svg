@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56" role="img" aria-label="Fairbanks Family Dentistry"><g transform="translate(2 2)"><defs>
+  <linearGradient id="m-t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e2a52"/><stop offset="1" stop-color="#081a35"/></linearGradient>
+  <linearGradient id="m-a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5cf2b5"/><stop offset=".5" stop-color="#2ad4d9"/><stop offset="1" stop-color="#9b7bff"/></linearGradient>
+  <clipPath id="m-c"><path d="M15 6c-6 0-10 4.6-10 10.6 0 7 3.6 10.6 4.8 16.4 1.4 7 2.4 15 6.6 15 3.8 0 4-10.4 9.6-10.4s5.8 10.4 9.6 10.4c4.2 0 5.2-8 6.6-15 1.2-5.8 4.8-9.4 4.8-16.4C47 10.6 43 6 37 6c-4.6 0-6.8 2.4-11 2.4S19.6 6 15 6Z"/></clipPath>
+</defs>
+<path d="M15 6c-6 0-10 4.6-10 10.6 0 7 3.6 10.6 4.8 16.4 1.4 7 2.4 15 6.6 15 3.8 0 4-10.4 9.6-10.4s5.8 10.4 9.6 10.4c4.2 0 5.2-8 6.6-15 1.2-5.8 4.8-9.4 4.8-16.4C47 10.6 43 6 37 6c-4.6 0-6.8 2.4-11 2.4S19.6 6 15 6Z" fill="url(#m-t)" />
+<g clip-path="url(#m-c)" fill="none" stroke-linecap="round">
+  <path d="M2 34C12 22 22 30 30 22S44 12 52 16" stroke="url(#m-a)" stroke-width="5" opacity=".95"/>
+  <path d="M2 42C14 32 24 38 32 31S46 24 54 26" stroke="url(#m-a)" stroke-width="3" opacity=".55"/>
+</g>
+<path d="M44 0c.5 3.6 1.9 5 5.5 5.5-3.6.5-5 1.9-5.5 5.5-.5-3.6-1.9-5-5.5-5.5 3.6-.5 5-1.9 5.5-5.5Z" fill="#5cf2b5"/></g></svg>
